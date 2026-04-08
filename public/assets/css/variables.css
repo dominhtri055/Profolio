@@ -1,0 +1,15 @@
+:root {
+  --bg: #0f172a;
+  --bg-soft: #111827;
+  --card: #1e293b;
+  --card-2: #243247;
+  --text: #f8fafc;
+  --text-soft: #cbd5e1;
+  --accent: #b238f8;
+  --accent-dark: #860ee9;
+  --border: rgba(255, 255, 255, 0.08);
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  --radius: 18px;
+  --max-width: 1200px;
+  --transition: 0.25s ease;
+}

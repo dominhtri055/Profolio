@@ -1,0 +1,81 @@
+@media (max-width: 992px) {
+  .hero-content,
+  .about-grid,
+  .about-page-grid,
+  .projects-grid,
+  .contact-page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .hero {
+    padding-top: 90px;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 76px;
+    right: 5%;
+    width: 230px;
+    background: #0f172a;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1rem;
+    box-shadow: var(--shadow);
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav.show {
+    display: flex;
+  }
+
+  .resume-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-buttons,
+  .contact-actions,
+  .center-action {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .center-action {
+    align-items: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .profile-box,
+  .about-card,
+  .about-page-card,
+  .contact-box,
+  .contact-info-card,
+  .contact-form-card {
+    padding: 1.3rem;
+  }
+}
